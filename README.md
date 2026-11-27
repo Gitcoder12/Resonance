@@ -37,3 +37,9 @@ This section supplements the maintainer-authored README above; it does not repla
 - Routing a low-latency request to a fast model
 - Selecting a lower-cost model for a simple classification task
 - Comparing provider quality, latency, and cost on the same prompt
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
