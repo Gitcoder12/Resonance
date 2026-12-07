@@ -1,4 +1,19 @@
 # Resonance
+
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 02 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 03 · [Confirmed findings](#confirmed-findings) | Section |
+| 04 · [Next actions](#next-actions) | Section |
+| 05 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
 Route any prompt to the best LLM — cost, speed, quality, automatic.
 
 
@@ -38,8 +53,3 @@ This section supplements the maintainer-authored README above; it does not repla
 - Selecting a lower-cost model for a simple classification task
 - Comparing provider quality, latency, and cost on the same prompt
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
